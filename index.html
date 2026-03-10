@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎵 增强版音乐播放器</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        color: white;
+      }
+      
+      .header {
+        text-align: center;
+        margin-bottom: 30px;
+        max-width: 800px;
+      }
+      
+      h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      }
+      
+      .subtitle {
+        font-size: 1.2em;
+        opacity: 0.9;
+        margin-bottom: 20px;
+      }
+      
+      .features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        margin-bottom: 30px;
+      }
+      
+      .feature {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 10px 20px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      
+      .container {
+        max-width: 800px;
+        width: 100%;
+      }
+      
+      .instructions {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 30px;
+        backdrop-filter: blur(10px);
+      }
+      
+      .instructions h3 {
+        margin-bottom: 15px;
+        color: #fff;
+      }
+      
+      .instructions ol {
+        margin-left: 20px;
+        margin-bottom: 15px;
+      }
+      
+      .instructions li {
+        margin-bottom: 8px;
+        opacity: 0.9;
+      }
+      
+      .player-container {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 20px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      }
+      
+      .footer {
+        margin-top: 30px;
+        text-align: center;
+        opacity: 0.7;
+        font-size: 0.9em;
+      }
+      
+      .footer a {
+        color: white;
+        text-decoration: underline;
+      }
+      
+      @media (max-width: 768px) {
+        h1 {
+          font-size: 2em;
+        }
+        
+        .feature {
+          font-size: 0.9em;
+          padding: 8px 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>🎵 增强版音乐播放器</h1>
+      <p class="subtitle">支持QQ音乐歌单数据抓取 + 完整播放控制</p>
+      
+      <div class="features">
+        <div class="feature">🎯 真实QQ音乐数据</div>
+        <div class="feature">🎵 完整播放控制</div>
+        <div class="feature">📱 响应式设计</div>
+        <div class="feature">🔧 本地缓存</div>
+        <div class="feature">🎨 美观UI</div>
+        <div class="feature">⚡ 高性能</div>
+      </div>
+    </div>
+    
+    <div class="container">
+      <div class="instructions">
+        <h3>使用说明</h3>
+        <ol>
+          <li><strong>选择歌单</strong> - 点击上方的歌单按钮切换不同歌单</li>
+          <li><strong>播放控制</strong> - 使用播放/暂停/上一首/下一首按钮</li>
+          <li><strong>进度控制</strong> - 拖动进度条选择播放位置</li>
+          <li><strong>音量调节</strong> - 使用滑块调节音量大小</li>
+          <li><strong>播放模式</strong> - 点击模式按钮切换播放模式</li>
+        </ol>
+        <p><strong>键盘快捷键</strong>: 空格键(播放/暂停) | 左右箭头(上一首/下一首) | 上下箭头(音量调节)</p>
+      </div>
+      
+      <div class="player-container">
+        <div id="root"></div>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p>音乐播放器项目 | 技术支持: Senior Product Manager + Senior Frontend Engineer</p>
+      <p>GitHub仓库: <a href="https://github.com/zhoujie2001/test" target="_blank">zhoujie2001/test</a></p>
+    </div>
+    
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
